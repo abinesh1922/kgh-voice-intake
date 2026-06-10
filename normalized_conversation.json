@@ -1,0 +1,74 @@
+[
+    {
+        "speaker": "PATIENT",
+        "text": "சரி",
+        "start_time": 0.21,
+        "end_time": 0.73
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "என்ன problem உங்களுக்கு?",
+        "start_time": 0.95,
+        "end_time": 2.89
+    },
+    {
+        "speaker": "PATIENT",
+        "text": "டாக்டர் 2 நாளா fever-உம் body pain-உம் இருக்கு.",
+        "start_time": 3.61,
+        "end_time": 7.67
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "Cold cough இருக்கா?",
+        "start_time": 8.13,
+        "end_time": 9.65
+    },
+    {
+        "speaker": "PATIENT",
+        "text": "கொஞ்சம் cold இருக்கு இந்த after night அதிகமா இருந்தது.",
+        "start_time": 10.23,
+        "end_time": 13.79
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "சரி temperature check பண்ணலாம் கொஞ்சம் fever இருக்கு water நல்லா cooling இருக்கிறீங்களா?",
+        "start_time": 14.51,
+        "end_time": 24.17
+    },
+    {
+        "speaker": "PATIENT",
+        "text": "இல்லை Doctor கொஞ்சம் கம்மியாக தான் குடிக்கிறேன்",
+        "start_time": 24.27,
+        "end_time": 29.45
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "அதான் weakness feel ஆகுது. rest எடுக்கணும். outside food avoid பண்ணுங்க.",
+        "start_time": 29.77,
+        "end_time": 34.63
+    },
+    {
+        "speaker": "PATIENT",
+        "text": "சீரியஸா டாக்டர்.",
+        "start_time": 35.77,
+        "end_time": 37.05
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "இல்லை இல்லை normal viral fever மாதிரி தெரியுது நான் medicine எழுதுகிறேன்",
+        "start_time": 38.03,
+        "end_time": 46.09
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "ஆமா",
+        "start_time": 46.11,
+        "end_time": 46.39
+    },
+    {
+        "speaker": "DOCTOR",
+        "text": "Injection வேணுமா doctor? இப்போ தேவையில்ல, tablet regular-ஆ எடுத்தா போதும். எவ்வளவு நாள் medicine எடுக்கணும்? 5 days continue-ஆ continue பண்ணுங்க. fever குறையலன்னா மறுபடியும் வாங்க. சரி doctor thanks. Welcome rest எடுங்க, சரி சீக்கிரம் சரி ஆயிடும்.",
+        "start_time": 46.41,
+        "end_time": 66.07
+    }
+]
